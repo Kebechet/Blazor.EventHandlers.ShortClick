@@ -5,6 +5,8 @@
 [![NuGet Downloads](https://img.shields.io/nuget/dt/Kebechet.Blazor.EventHandlers.ShortClick)](https://www.nuget.org/packages/Kebechet.Blazor.EventHandlers.ShortClick/)
 [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/samuel_sidor.svg?style=social&label=Follow%20samuel_sidor)](https://x.com/samuel_sidor)
 
+> 💼 **Need a developer for a Blazor or .NET MAUI Blazor Hybrid app?** I wrote this package and contribute to .NET MAUI. [Contact me →](https://www.linkedin.com/in/samuel-sidor/)
+
 This package contains `@onshortclick` event handler.
 
 **Motivation:** In order to unify development experience among multiple platforms I have decided to create `onshortclick` event for cases when you would like to use [@onlongpress](https://github.com/Kebechet/Blazor.EventHandlers.LongPress) event handler. Because for example on Windows browser `onclick` event is triggered even after holding `mousedown` for more than 500ms. On the other side mobile devices behave differently. And `onclick` is not triggered after more than 400-500ms .
